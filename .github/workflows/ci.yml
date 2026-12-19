@@ -82,7 +82,7 @@ jobs:
 
   ui-tests:
     name: UI tests (Playwright)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     needs: unit-tests
     steps:
       - name: Check out repository
